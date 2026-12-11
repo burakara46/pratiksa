@@ -1,7 +1,6 @@
 
 import type { Metadata } from "next";
 import Script from "next/script";
-c
 
 const GA_ID = "G-3P2XD09YCZ";
 
